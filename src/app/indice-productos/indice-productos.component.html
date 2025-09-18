@@ -1,0 +1,24 @@
+<h2>Laptops</h2>
+<button mat-flat-button routerLink="/productos/crear">
+    Crear nueva laptop
+</button>
+
+@if (laptops){
+    <table mat-table [dataSource]="laptops" class="mat-elevation-z8 indice-elementos">
+        <ng-container matColumnDef="nombre">
+            <th mat-header-cell *matHeaderCellDef>Nombre</th>
+            <th mat-cell *matCellDef="let laptop">{{laptop.nombre}}</th>
+        </ng-container>
+
+        <ng-container matColumnDef="acciones">
+            <th mat-header-cell *matHeaderCellDef>Acciones</th>
+            <th mat-cell *matCellDef="let laptop">
+                <a mat-flat-button routerLink="/productos/editar/{{laptop.id}}">Editar</a>
+                <button mat-flat-button color="warn" (click)="borrar(laptop.id)">Borrar</button>
+            </th>
+        </ng-container>
+
+        <tr mat-header-row *matHeaderRowDef="columnasAmostrar"></tr>
+        <tr mat-row *matRowDef="let row; columns: columnasAmostrar"></tr>
+    </table>
+}

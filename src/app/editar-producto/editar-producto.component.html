@@ -1,0 +1,11 @@
+<h2>Editar Laptop</h2>
+
+<form [formGroup]="form" (ngSubmit)="guardarCambios()">
+  
+  <div>
+    <label>Nombre:</label>
+    <input type="text" formControlName="nombre">
+  </div>
+
+  <button type="submit">Guardar Cambios</button>
+</form>

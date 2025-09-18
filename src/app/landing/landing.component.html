@@ -1,0 +1,7 @@
+<h2>Lista de Climas</h2>
+    <ul *ngFor = "let clima of climas">
+          <div>FECHA:{{ clima.date}}</div>
+          <div>Temperatua Celcius:{{ clima.temperatureC}}</div>
+          <div>Temperatua Farehenit:{{ clima.temperatureF}}</div>
+          <div>Temperatua Summary: {{ clima.summary }}</div>
+    </ul>

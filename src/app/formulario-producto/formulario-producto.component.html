@@ -1,0 +1,11 @@
+<h2>Crear Laptop</h2>
+<form (submit)="guardarCambio()" [formGroup]="form">
+    <mat-form-field apperance = "outline">
+        <mat-label>Nombre</mat-label>
+        <input [formControl]="form.controls.nombre" matInput />
+    </mat-form-field>
+    <div>
+        <button type="submit" mat-flat-button>Guardar Cambios</button>
+        <a mat-stroked-button routerLink="/productos">Cancelar</a>
+    </div>
+</form>
